@@ -1,0 +1,109 @@
+  startTime: 1756244252436
+
+}
+
+[PERFORMANCE] Memory Usage: { rss: '104MB', heapUsed: '32MB', external: '3MB' }
+
+[PERFORMANCE] Database: {
+
+  totalConnections: 0,
+
+  idleConnections: 0,
+
+  waitingClients: 0,
+
+  queryCount: 0,
+
+  errorCount: 0
+
+}
+
+[PERFORMANCE] Cache: {
+
+  cacheSize: 0,
+
+  expirationSize: 0,
+
+  memoryUsage: {
+
+    rss: 108589056,
+
+    heapTotal: 38035456,
+
+    heapUsed: 33076344,
+
+    external: 3424557,
+
+    arrayBuffers: 399261
+
+  }
+
+}
+
+[PERFORMANCE] Metrics: {
+
+  commandsExecuted: 2,
+
+  messagesProcessed: 97,
+
+  errorsEncountered: 0,
+
+  lastCleanup: 1756305452501,
+
+  startTime: 1756244252436
+
+}
+
+[ADMIN MONITOR] Error updating activity: TypeError: (configs || []) is not iterable
+
+    at AdminMonitor.updateActivity (/app/utils/adminMonitor.js:98:43)
+
+    at Object.execute (/app/events/messageCreate.js:39:37)
+
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+
+[ADMIN MONITOR] Error updating activity: TypeError: (configs || []) is not iterable
+
+    at AdminMonitor.updateActivity (/app/utils/adminMonitor.js:98:43)
+
+    at Object.execute (/app/events/messageCreate.js:39:37)
+
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+
+[ADMIN MONITOR] Error updating activity: TypeError: (configs || []) is not iterable
+
+    at AdminMonitor.updateActivity (/app/utils/adminMonitor.js:98:43)
+
+    at Object.execute (/app/events/messageCreate.js:39:37)
+
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+
+[ADMIN MONITOR] Error updating activity: TypeError: (configs || []) is not iterable
+
+    at AdminMonitor.updateActivity (/app/utils/adminMonitor.js:98:43)
+
+    at Object.execute (/app/events/messageCreate.js:39:37)
+
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+
+[ADMIN MONITOR] Error updating activity: TypeError: (configs || []) is not iterable
+
+    at AdminMonitor.updateActivity (/app/utils/adminMonitor.js:98:43)
+
+    at Object.execute (/app/events/messageCreate.js:39:37)
+
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+
+[COMMANDS] Error executing say (418ms): Cannot read properties of null (reading 'has')
+
+[COMMANDS] Error executing say (586ms): Cannot read properties of null (reading 'has')
+
+[ADMIN MONITOR] Error updating activity: TypeError: (configs || []) is not iterable
+
+    at AdminMonitor.updateActivity (/app/utils/adminMonitor.js:98:43)
+
+    at Object.execute (/app/events/messageCreate.js:39:37)
+
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+
+[COMMANDS] Error executing say (510ms): Cannot read properties of null (reading 'has')
